@@ -21,6 +21,9 @@ const LEAF_COLORS_DARK = ["#e74c3c", "#e67e22", "#f1c40f", "#d35400", "#f4d03f"]
 const SPRING_COLORS_LIGHT = ["#2ecc71", "#27ae60", "#1abc9c", "#58d68d", "#82e0aa"];
 const SPRING_COLORS_DARK = ["#58d68d", "#82e0aa", "#a9dfbf", "#2ecc71", "#1abc9c"];
 
+// Ramp from the original snowflake cyan to white; one shade per flake.
+const SNOW_COLORS = ["#00bcd4", "#40cddf", "#80deea", "#bfeef4", "#ffffff"];
+
 const PINK_COLORS = ["#ffd1dc", "#fbc2d7", "#f9a8d4", "#ffe4ec", "#f4c2d7"];
 const PINK_COLORS_DARK = ["#f9a8d4", "#fbc2d7", "#ffd1dc", "#ffe4ec", "#f4c2d7"];
 
@@ -63,8 +66,8 @@ const SEASON_CONFIG = {
   },
   winter: {
     paths: SNOWFLAKE_PATHS,
-    colorsLight: ["#00bcd4"],
-    colorsDark: ["#ffffff"],
+    colorsLight: SNOW_COLORS,
+    colorsDark: SNOW_COLORS,
     swayAmp: 15,
     tiltMin: 5,
     tiltRange: 10,
